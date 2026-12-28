@@ -62,9 +62,9 @@ li{margin:9px 0}
 <div class="drawer hidden" id="drawer" onclick="if(event.target===this)closeMenu()">
 <div class="panel"><div class="coin">A</div><h2>Allsila Kag ALA</h2>
 <p class="center small" id="menuUser"></p>
-<button onclick="go('Home')">🏠 Trang chủ</button>
-<button onclick="go('Wallet')">👛 Ví ALA & Ví Pi</button>
-<button onclick="go('Market')">🛒 Mua sắm</button>
+<button onclick="go('Home')"> BDS Trang chủ</button>
+<button onclick="go('Wallet')">💳 Ví ALA & Ví Pi</button>
+<button onclick="go('Market')">🏪 Mua sắm</button>
 <button onclick="go('Business')">🏢 Doanh nghiệp</button>
 <button onclick="go('Security')">🛡️ An ninh AI</button>
 <button onclick="go('Team')">👥 Vòng bảo mật & Ref</button>
@@ -282,8 +282,8 @@ li{margin:9px 0}
 </div></div>
 
 <nav class="nav hidden" id="bottomNav">
-<button onclick="go('Home')">🏠<br>Trang chủ</button>
-<button onclick="go('Wallet')">👛<br>Ví</button>
+<button onclick="go('Home')">🏚️<br>Trang chủ</button>
+<button onclick="go('Wallet')">💳<br>Ví</button>
 <button onclick="go('Market')">🛒<br>Mua sắm</button>
 <button onclick="go('Mainnet')">🚀<br>Mainnet</button>
 <button onclick="openMenu()">☰<br>Tùy chọn</button>
@@ -759,7 +759,7 @@ function alaAddrBox(){
  if(document.getElementById('alaAddr'))return;
  const sw=document.getElementById('alaSwap');if(!sw)return;
  const d=document.createElement('div');d.id='alaAddr';
- d.innerHTML=`<h3>📒 Sổ địa chỉ token</h3>
+ d.innerHTML=`<h3>📇 Sổ địa chỉ token</h3>
  <select id="adCoin" onchange="adNet.textContent='Mạng: '+ALA_NET[this.value]">
  ${ALA_COINS.map(c=>`<option>${c[1]}</option>`).join('')}</select>
  <p id="adNet" style="opacity:.7">Mạng: Bitcoin</p>
